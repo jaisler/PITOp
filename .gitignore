@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: MIT
+
+# macOS
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv*/
+
+# Build and packaging outputs
+/build/
+/dist/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+
+# Documentation build output
+/docs/build/
+
+# Generated/local project data
+/output/
