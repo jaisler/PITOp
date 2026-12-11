@@ -1,0 +1,21 @@
+# CONFIGURATION FILE 
+# All paths are to be given without final slash.
+
+# Paths
+# -----
+paths: 
+  # In:
+  flow: /path/to/flow/directory
+  geometry: /path/to/geometry/directory
+  # Out:
+  output: /path/to/output/directory
+
+# Spatial dimension
+# -----------------
+dimension: 2
+
+# Files
+# -----
+files:
+  flowfield: flow.vtu    
+  geometry: geometry.geo  
