@@ -14,7 +14,8 @@ geometries subject to governing equations and design constraints.
 - Keep the implementation simple, modular and readable.
 - Avoid unnecessary refactoring and additional dependencies.
 - Follow the existing coding style and project structure.
-- Use NumPy-style docstrings and meaningful variable names. Always add PARAMETERS and RETURNS in the docstrings.
+- Use NumPy-style docstrings and meaningful variable names. 
+- Always add PARAMETERS and RETURNS in the docstrings.
 - Do not modify files unless explicitly requested.
 
 ## Development principles
