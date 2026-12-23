@@ -16,5 +16,6 @@ All notable changes to this project will be documented in this file.
 
 ### Removed
 - Removed specialised agents (#5)
+- Removed specialised agents (#6)
 
 ### Fixed
