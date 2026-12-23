@@ -24,16 +24,6 @@ __pycache__/
 # Generated/local project data
 /output/
 
-# Codex local configuration and overrides
+# Local AI agent configurations
 AGENTS.override.md
-/.codex/**
-
-# Keep shared project configuration
-!/.codex/config.toml
-
-# Keep shared agent definitions
-!/.codex/agents/
-!/.codex/agents/*.toml
-
-# Ignore personal agent definitions
-/.codex/agents/*.local.toml
+/.codex/
