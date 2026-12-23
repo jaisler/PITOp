@@ -1,8 +1,9 @@
 # PITOp
 
-PITOp (Physics-Informed Topology Optimization) is a PyTorch framework for
-designing fluid passages. The initial formulation targets steady,
-two-dimensional incompressible and compressible flows on a fixed domain.
+PITOp (Physics-Informed Topology Optimization) is a PyTorch framework
+for designing fluid passages. It combines physics-informed neural
+networks with topology optimisation to determine optimal flow
+geometries subject to governing equations and design constraints.
 
 ## General instructions
 
